@@ -1,278 +1,610 @@
-﻿<!DOCTYPE html>
+
+<!doctype html>
 <html lang="en">
-<head>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="GameHub Arena is a casual mobile gaming app landing page with clear app details, screenshots, support, and download links."
+    >
+    <title>GameHub Arena | Casual Mobile Gaming</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #ffffff;
+        --ink: #111827;
+        --muted: #5b6472;
+        --line: #d9dee7;
+        --soft: #f5f7fb;
+        --blue: #2563eb;
+        --green: #0f9f6e;
+        --pink: #db2777;
+        --amber: #d97706;
+      }
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TRUSTED RUMMY APPS</title>
+      * {
+        box-sizing: border-box;
+      }
 
-<!-- ✅ META PIXEL -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '3411000329077981');
-fbq('track', 'PageView');
-</script>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: var(--ink);
+        background: var(--bg);
+      }
 
-<style>
-body{
-font-family:'Segoe UI',Arial;
-background:#1a0633;
-margin:0;
-display:flex;
-justify-content:center;
-color:#fff;
-}
-.container{
-width:100%;
-max-width:500px;
-background:#2c0b4d;
-min-height:100vh;
-display:flex;
-flex-direction:column;
-}
-.header{
-display:flex;
-align-items:center;
-justify-content:space-between;
-padding:8px;
-background:#23083d;
-}
-.header-title{
-font-size:14px;
-font-weight:bold;
-text-align:center;
-flex:1;
-}
-.social-link{
-text-decoration:none;
-color:#fff;
-font-size:11px;
-text-align:center;
-width:65px;
-}
-.social-link img{
-width:30px;
-height:30px;
-border-radius:50%;
-display:block;
-margin:auto;
-}
-.game-list{
-padding:8px;
-flex:1;
-}
-.game-card{
-display:flex;
-justify-content:space-between;
-align-items:center;
-background:#3d1266;
-padding:9px;
-margin-bottom:8px;
-border-radius:14px;
-border:1px solid #5e1fad;
-}
-.info{
-display:flex;
-align-items:center;
-gap:10px;
-}
-.icon-wrap{position:relative;}
-.icon-img{
-width:52px;
-height:52px;
-border-radius:12px;
-border:2px solid gold;
-}
-.hot-badge{
-position:absolute;
-top:-6px;
-left:-6px;
-background:red;
-color:#fff;
-font-size:8px;
-padding:3px 5px;
-border-radius:8px;
-animation:blink .8s infinite;
-}
-@keyframes blink{
-0%{opacity:1;}
-100%{opacity:.4;}
-}
-.details h3{
-margin:0;
-font-size:15px;
-font-weight:600;
-}
-.details p{
-margin:2px 0;
-font-size:11px;
-color:#c5b3ff;
-}
-.redeem{
-color:#00ff6a;
-font-weight:bold;
-}
-.download-btn{
-background:linear-gradient(145deg,#ffd700,#ff8f00);
-color:#000;
-padding:7px 16px;
-border-radius:18px;
-text-decoration:none;
-font-weight:bold;
-font-size:12px;
-}
-.footer{
-text-align:center;
-padding:6px;
-font-size:10px;
-color:#aaa;
-background:#23083d;
-}
-</style>
-</head>
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
 
-<body>
-<div class="container">
+      button,
+      .button {
+        border: 0;
+        border-radius: 8px;
+        cursor: pointer;
+        font: inherit;
+      }
 
-<div class="header">
-<a href="https://t.me/+hnQmzqBO0J00NWM1" class="social-link">
-<img src="https://i.postimg.cc/1XmfW02g/download-.jpg">WhatsApp
-</a>
+      .shell {
+        width: min(1120px, calc(100% - 32px));
+        margin: 0 auto;
+      }
 
-<div class="header-title">TRUSTED RUMMY APPS</div>
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        border-bottom: 1px solid rgba(217, 222, 231, 0.88);
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(16px);
+      }
 
-<a href="https://t.me/+hnQmzqBO0J00NWM1" class="social-link">
-<img src="https://i.postimg.cc/bYxx33Gm/download-.jpg">Telegram
-</a>
-</div>
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 72px;
+        gap: 18px;
+      }
 
-<div class="game-list">
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 800;
+        letter-spacing: 0;
+      }
 
-<!-- GAME 1 -->
-<div class="game-card">
-<div class="info">
-<div class="icon-wrap">
-<div class="hot-badge">HOT</div>
-<img src="https://i.postimg.cc/Jz4G3QJ9/download.jpg" class="icon-img">
-</div>
-<div class="details">
-<h3>JAIHO SLOTS</h3>
-<p>⬇ 10M+ | Upto 50</p>
-<p class="redeem">Min. Redeem 100/-</p>
-</div>
-</div>
-<a href="https://d1bjlwgcobo9al.cloudfront.net/16/41365932/indslots_G755MM2LBG2.apk" class="download-btn">DOWNLOAD</a>
-</div>
+      .brand-mark {
+        display: grid;
+        place-items: center;
+        width: 38px;
+        height: 38px;
+        border-radius: 8px;
+        color: #fff;
+        background: linear-gradient(135deg, var(--blue), var(--green));
+        box-shadow: 0 12px 30px rgba(37, 99, 235, 0.18);
+      }
 
-<!-- GAME 2 -->
-<div class="game-card">
-<div class="info">
-<div class="icon-wrap">
-<div class="hot-badge">HOT</div>
-<img src="https://i.postimg.cc/SRNw1jGT/download-.jpg" class="icon-img">
-</div>
-<div class="details">
-<h3>RUMMY 888</h3>
-<p>⬇ 15M+ | Upto 60</p>
-<p class="redeem">Min. Redeem 100/-</p>
-</div>
-</div>
-<a href="https://d1bjlwgcobo9al.cloudfront.net/16/41365932/indslots_G755MM2LBG2.apk" class="download-btn">DOWNLOAD</a>
-</div>
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
 
-<!-- GAME 3 -->
-<div class="game-card">
-<div class="info">
-<div class="icon-wrap">
-<div class="hot-badge">HOT</div>
-<img src="https://i.postimg.cc/Y0hdmF3Z/download-.jpg" class="icon-img">
-</div>
-<div class="details">
-<h3>YONO 777</h3>
-<p>⬇ 12M+ | Upto 70</p>
-<p class="redeem">Min. Redeem 120/-</p>
-</div>
-</div>
-<a href="https://d1bjlwgcobo9al.cloudfront.net/17/27064171/bingo101_6YFWELRHKJW.apk" class="download-btn">DOWNLOAD</a>
-</div>
+      .nav-links a:hover {
+        color: var(--ink);
+      }
 
-<!-- GAME 4 -->
-<div class="game-card">
-<div class="info">
-<div class="icon-wrap">
-<div class="hot-badge">HOT</div>
-<img src="https://i.postimg.cc/h4kY7CkY/download-.jpg" class="icon-img">
-</div>
-<div class="details">
-<h3>IND CLUB</h3>
-<p>⬇ 8M+ | Upto 50</p>
-<p class="redeem">Min. Redeem 100/-</p>
-</div>
-</div>
-<a href="https://d1bjlwgcobo9al.cloudfront.net/6/48918587/yonoslots_Y9JJ92FVGC7.apk" class="download-btn">DOWNLOAD</a>
-</div>
+      .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1.02fr) minmax(320px, 0.78fr);
+        gap: 56px;
+        align-items: center;
+        padding: 72px 0 52px;
+      }
 
-<!-- GAME 5 -->
-<div class="game-card">
-<div class="info">
-<div class="icon-wrap">
-<div class="hot-badge">HOT</div>
-<img src="https://i.supaimg.com/5f2214bb-54b0-45b0-ba2a-4fcf66d9e9b0/00f1f889-8f55-4c0d-a5ca-e2befa3cf066.png" class="icon-img">
-</div>
-<div class="details">
-<h3>SPIN 101</h3>
-<p>⬇ 9M+ | Upto 55</p>
-<p class="redeem">Min. Redeem 100/-</p>
-</div>
-</div>
-<a href="https://d1bjlwgcobo9al.cloudfront.net/6/48918587/yonoslots_Y9JJ92FVGC7.apk" class="download-btn">DOWNLOAD</a>
-</div>
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin: 0 0 18px;
+        color: var(--green);
+        font-weight: 750;
+        font-size: 0.9rem;
+      }
 
-<!-- GAME 6 -->
-<div class="game-card">
-<div class="info">
-<div class="icon-wrap">
-<div class="hot-badge">HOT</div>
-<img src="https://i.supaimg.com/5f2214bb-54b0-45b0-ba2a-4fcf66d9e9b0/a8c856bd-397f-42f6-a1b7-832e04b2d76c.jpg" class="icon-img">
-</div>
-<div class="details">
-<h3>RUMMY LUDO</h3>
-<p>⬇ 5M+ | Upto 60</p>
-<p class="redeem">Min. Redeem 150/-</p>
-</div>
-</div>
-<a href="https://d1bjlwgcobo9al.cloudfront.net/26/26744271/jaihoslots_EGPN3VPMR7H.apk" class="download-btn">DOWNLOAD</a>
-</div>
+      .eyebrow::before {
+        content: "";
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--green);
+      }
 
-<!-- GAME 7 -->
-<div class="game-card">
-<div class="info">
-<div class="icon-wrap">
-<div class="hot-badge">HOT</div>
-<img src="https://i.supaimg.com/5f2214bb-54b0-45b0-ba2a-4fcf66d9e9b0/7d38f905-12a6-4c6f-8c01-6a04518d791e.png" class="icon-img">
-</div>
-<div class="details">
-<h3>IND RUMMY</h3>
-<p>⬇ 20M+ | Upto 80</p>
-<p class="redeem">Min. Redeem 100/-</p>
-</div>
-</div>
-<a href="https://d1bjlwgcobo9al.cloudfront.net/26/26744271/jaihoslots_EGPN3VPMR7H.apk" class="download-btn">DOWNLOAD</a>
-</div>
+      h1 {
+        margin: 0;
+        max-width: 760px;
+        font-size: clamp(2.75rem, 6vw, 5.9rem);
+        line-height: 0.95;
+        letter-spacing: 0;
+      }
 
-</div>
+      .hero-copy {
+        max-width: 660px;
+        margin: 24px 0 0;
+        color: var(--muted);
+        font-size: clamp(1.02rem, 1.6vw, 1.22rem);
+        line-height: 1.65;
+      }
 
-<div class="footer">
-© 2026 Gaming Portal | 18+
-</div>
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 34px;
+      }
 
-</div>
-</body>
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        padding: 0 18px;
+        font-weight: 760;
+      }
+
+      .button.primary {
+        color: #fff;
+        background: var(--ink);
+      }
+
+      .button.secondary {
+        border: 1px solid var(--line);
+        background: #fff;
+      }
+
+      .trust-row {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+        max-width: 620px;
+        margin-top: 36px;
+      }
+
+      .trust-item {
+        min-height: 82px;
+        padding: 16px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fff;
+      }
+
+      .trust-item strong {
+        display: block;
+        margin-bottom: 5px;
+        font-size: 1.16rem;
+      }
+
+      .trust-item span {
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+
+      .phone-wrap {
+        display: flex;
+        justify-content: center;
+      }
+
+      .phone {
+        width: min(360px, 100%);
+        aspect-ratio: 9 / 18;
+        padding: 14px;
+        border: 1px solid #cfd6e3;
+        border-radius: 34px;
+        background: #111827;
+        box-shadow: 0 32px 80px rgba(17, 24, 39, 0.18);
+      }
+
+      .screen {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        overflow: hidden;
+        border-radius: 24px;
+        background: #f9fbff;
+      }
+
+      .game-top {
+        padding: 18px;
+        color: #fff;
+        background:
+          radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.22), transparent 24%),
+          linear-gradient(135deg, #2563eb 0%, #0f9f6e 100%);
+      }
+
+      .game-top small,
+      .game-top h2 {
+        display: block;
+        margin: 0;
+      }
+
+      .game-top h2 {
+        margin-top: 8px;
+        font-size: 2.15rem;
+        line-height: 1;
+      }
+
+      .level-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        padding: 16px;
+      }
+
+      .tile {
+        display: grid;
+        place-items: center;
+        aspect-ratio: 1;
+        border-radius: 8px;
+        color: #fff;
+        font-weight: 900;
+        box-shadow: inset 0 -10px 16px rgba(17, 24, 39, 0.12);
+      }
+
+      .tile:nth-child(4n + 1) {
+        background: var(--blue);
+      }
+
+      .tile:nth-child(4n + 2) {
+        background: var(--pink);
+      }
+
+      .tile:nth-child(4n + 3) {
+        background: var(--green);
+      }
+
+      .tile:nth-child(4n) {
+        background: var(--amber);
+      }
+
+      .screen-panel {
+        margin: auto 16px 16px;
+        padding: 16px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fff;
+      }
+
+      .progress-label {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 10px;
+        color: var(--muted);
+        font-size: 0.86rem;
+      }
+
+      .progress {
+        height: 9px;
+        overflow: hidden;
+        border-radius: 999px;
+        background: #e7ebf2;
+      }
+
+      .progress span {
+        display: block;
+        width: 72%;
+        height: 100%;
+        background: linear-gradient(90deg, var(--blue), var(--green));
+      }
+
+      section {
+        padding: 58px 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .section-head {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 26px;
+        margin-bottom: 26px;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: clamp(1.85rem, 3vw, 3rem);
+        line-height: 1.05;
+      }
+
+      .section-head p {
+        max-width: 420px;
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.55;
+      }
+
+      .features {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .feature {
+        min-height: 178px;
+        padding: 22px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--soft);
+      }
+
+      .feature-icon {
+        display: grid;
+        place-items: center;
+        width: 42px;
+        height: 42px;
+        margin-bottom: 18px;
+        border-radius: 8px;
+        color: #fff;
+        background: var(--ink);
+      }
+
+      .feature h3 {
+        margin: 0 0 8px;
+        font-size: 1.08rem;
+      }
+
+      .feature p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.55;
+      }
+
+      .download-band {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 20px;
+        align-items: center;
+        padding: 28px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #f8fafc;
+      }
+
+      .download-band p {
+        margin: 8px 0 0;
+        color: var(--muted);
+      }
+
+      .store-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 10px;
+      }
+
+      .store {
+        min-width: 150px;
+        color: #fff;
+        background: var(--ink);
+      }
+
+      .site-footer {
+        padding: 28px 0 36px;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .footer-inner {
+        display: flex;
+        justify-content: space-between;
+        gap: 18px;
+        border-top: 1px solid var(--line);
+        padding-top: 24px;
+      }
+
+      .legal {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      @media (max-width: 820px) {
+        .nav {
+          min-height: 64px;
+        }
+
+        .nav-links {
+          display: none;
+        }
+
+        .hero {
+          grid-template-columns: 1fr;
+          gap: 38px;
+          padding-top: 50px;
+        }
+
+        .phone-wrap {
+          justify-content: flex-start;
+        }
+
+        .trust-row,
+        .features,
+        .download-band {
+          grid-template-columns: 1fr;
+        }
+
+        .section-head {
+          display: block;
+        }
+
+        .section-head p {
+          margin-top: 12px;
+        }
+
+        .store-buttons {
+          justify-content: flex-start;
+        }
+      }
+
+      @media (max-width: 520px) {
+        .shell {
+          width: min(100% - 24px, 1120px);
+        }
+
+        .hero {
+          padding-top: 38px;
+        }
+
+        .actions,
+        .store-buttons {
+          flex-direction: column;
+        }
+
+        .button {
+          width: 100%;
+        }
+
+        .phone {
+          border-radius: 28px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="shell nav" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="GameHub Arena home">
+          <span class="brand-mark" aria-hidden="true">G</span>
+          <span>GameHub Arena</span>
+        </a>
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#download">Download</a>
+          <a href="#support">Support</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <div class="shell hero">
+        <div>
+          <p class="eyebrow">Casual games for quick daily play</p>
+          <h1>GameHub Arena</h1>
+          <p class="hero-copy">
+            Play fast skill-based mini games, unlock levels, track progress, and compete with friends in a
+            lightweight app built for short, fun sessions.
+          </p>
+          <div class="actions" aria-label="Primary actions">
+            <a class="button primary" href="#download">Get the app</a>
+            <a class="button secondary" href="#features">See features</a>
+          </div>
+          <div class="trust-row" aria-label="App highlights">
+            <div class="trust-item">
+              <strong>4.7/5</strong>
+              <span>Average player rating</span>
+            </div>
+            <div class="trust-item">
+              <strong>12+</strong>
+              <span>Mini games included</span>
+            </div>
+            <div class="trust-item">
+              <strong>Free</strong>
+              <span>Optional in-app purchases</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="phone-wrap" aria-label="Game app preview">
+          <div class="phone">
+            <div class="screen">
+              <div class="game-top">
+                <small>Today&apos;s Challenge</small>
+                <h2>Level Rush</h2>
+              </div>
+              <div class="level-grid" aria-hidden="true">
+                <span class="tile">1</span>
+                <span class="tile">2</span>
+                <span class="tile">3</span>
+                <span class="tile">4</span>
+                <span class="tile">5</span>
+                <span class="tile">6</span>
+                <span class="tile">7</span>
+                <span class="tile">8</span>
+                <span class="tile">9</span>
+              </div>
+              <div class="screen-panel">
+                <div class="progress-label">
+                  <span>Weekly progress</span>
+                  <strong>72%</strong>
+                </div>
+                <div class="progress" aria-hidden="true"><span></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section id="features">
+        <div class="shell">
+          <div class="section-head">
+            <h2>Built for honest, simple fun.</h2>
+            <p>
+              A clear product page for ads, app review, and players who want to understand what they are
+              downloading before they tap.
+            </p>
+          </div>
+          <div class="features">
+            <article class="feature">
+              <div class="feature-icon" aria-hidden="true">1</div>
+              <h3>Mini-game collection</h3>
+              <p>Short puzzle, reflex, and arcade challenges that are easy to start and satisfying to master.</p>
+            </article>
+            <article class="feature">
+              <div class="feature-icon" aria-hidden="true">2</div>
+              <h3>Player progression</h3>
+              <p>Daily missions, unlockable levels, and fair leaderboards give returning players a reason to improve.</p>
+            </article>
+            <article class="feature">
+              <div class="feature-icon" aria-hidden="true">3</div>
+              <h3>Transparent app details</h3>
+              <p>Clear age rating, purchase notes, support access, and privacy links help keep the campaign compliant.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="download">
+        <div class="shell">
+          <div class="download-band">
+            <div>
+              <h2>Ready to play?</h2>
+              <p>Replace these buttons with your real App Store and Google Play URLs before launching ads.</p>
+            </div>
+            <div class="store-buttons">
+              <a class="button store" href="#" aria-label="Download on the App Store">App Store</a>
+              <a class="button store" href="#" aria-label="Get it on Google Play">Google Play</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="support" class="site-footer">
+      <div class="shell footer-inner">
+        <span>&copy; 2026 GameHub Arena. All rights reserved.</span>
+        <div class="legal">
+          <a href="mailto:support@example.com">Support</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
